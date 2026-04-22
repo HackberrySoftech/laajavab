@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&amp;display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&amp;display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&amp;display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&amp;display=swap');
+/* @font-face {
+    font-family: 'bodoni';
+    src: url('/assets/fonts/BodoniFLF-Bold.ttf') format('truetype');
+
+  } */
+  
+  @font-face {
+    font-family: 'manrope';
+    src: url('/assets/fonts/Manrope-Regular.ttf') format('truetype');
+
+  }
+  /* @font-face {
+    font-family: 'crimson-pro';
+    src: url('/assets/fonts/CrimsonPro-ExtraLight.ttf') format('truetype');
+
+  }
+  @font-face {
+    font-family: 'albert-sans';
+    src: url('/assets/fonts/AlbertSans[wght].ttf') format('truetype');
+  } */
+  @font-face {
+    font-family: 'montserrat';
+    src: url('/assets/fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
+
+  }
